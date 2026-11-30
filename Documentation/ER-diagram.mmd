@@ -1,0 +1,10 @@
+erDiagram
+ Roles ||--o{ Users : assigns
+ Categories ||--o{ Subcategories : contains
+ Subcategories ||--o{ Products : groups
+ Products ||--o{ ProductVariants : has
+ Sizes ||--o{ ProductVariants : describes
+ Customers ||--o{ Orders : places
+ Users ||--o{ Orders : creates
+ Orders ||--|{ OrderItems : contains
+ ProductVariants ||--o{ OrderItems : ordered
